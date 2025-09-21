@@ -1,2 +1,13 @@
-# TIC_TAC_TOE
-Tic Tac Toe (also known as Noughts and Crosses or X and O) is a classic two-player game where players take turns marking spaces in a 3×3 grid. The first player to align three of their marks (either "X" or "O") horizontally, vertically, or diagonally wins the game. 
+# 🎮 Tic Tac Toe
+
+A simple and fun implementation of the classic Tic Tac Toe game for two players. This game is playable in the terminal/console and helps beginners learn programming fundamentals.
+
+---
+
+## ✨ Features
+
+- 2-player mode (play with a friend)
+- 3x3 grid interface
+- Input validation
+- Win/draw detection
+- Clean and readable code
